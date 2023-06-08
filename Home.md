@@ -1,6 +1,9 @@
 Využití sítě
+
 •	sdílení prostředků (datových souborů – programy, data)
+
 •	technických prostředků (drahé periferie, kapacity)
+
 •	komunikace (mezi uživateli, mezi programy)
 LAN
 •	malý rozsah
@@ -1050,15 +1053,29 @@ IPV6
 -pošle-li někdo datagram adresovaný cestujícímu počítači, domácí agent jej předá ESP tunelem
 -mobilní počítač provede optimalizaci cesty – ohlásí partnerovi, že jeho aktuální adresa je jiná
 -po optimalizace budou data přenášena přímo
+
 •	Přechodové mechanismy
+
 ◦	tunelování
+
 -přenos jednoho protokolu druhým – oba konce hovoří stejným protokolem, síť mezi nimi ne
+
 -statické tunely
--6to4 – automatické, adresy 2002::/16, z jedné IPv4 adresy se vytvoří prefix pro adresování celé IPv6 sítě, nespolehlivé – nahrazeno 6rd
+
+-6to4 – automatické, adresy 2002::/16, z jedné IPv4 adresy se vytvoří prefix pro adresování celé IPv6 sítě, nespolehlivé 
+
+– nahrazeno 6rd
+
 -TEREDO – prochází NATy, pro domácí připojení, pomalé
+
 -SOFTWIRES – pracovní skupina vyvíjející nové principy tunelování
+
 ◦	překlad 
+
 -překlad paketů mezi IPv4 a IPv6
+
 -SIIT – základní pravidla jak překládat kterou položku, neřeší adresy, využíváno ostatními
+
 -NAT-PT – překlad adres podobný IPv4 NATu, snaha o obousměrnou propustnost, úpravy DNS, zavrženo pro řadu praktických nedostatků
+
 -NAT64 + DNS64 – nástupci NATPT, jednosměrné
